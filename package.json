@@ -1,0 +1,25 @@
+{
+  "name": "usage-based-billing",
+  "version": "1.0.0",
+  "description": "Usage-based billing system: usage tracking, config-driven pricing strategies, and invoice generation. Standard library only, zero dependencies.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/driver.ts",
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "billing",
+    "usage-based",
+    "pricing",
+    "invoice"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "typescript": "^5.8.0"
+  }
+}

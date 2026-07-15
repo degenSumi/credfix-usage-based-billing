@@ -1,0 +1,29 @@
+{
+  "storage": {
+    "model": "flat",
+    "unit": "GB-hour",
+    "params": {
+      "ratePerUnit": "0.02"
+    }
+  },
+  "compute": {
+    "model": "tiered",
+    "unit": "compute-hour",
+    "params": {
+      "tiers": [
+        { "upTo": 100, "rate": "0.10" },
+        { "upTo": 1000, "rate": "0.08" },
+        { "upTo": null, "rate": "0.05" }
+      ]
+    }
+  },
+  "api": {
+    "model": "subscription",
+    "unit": "call",
+    "params": {
+      "monthlyFee": "50",
+      "includedUnits": 1000000,
+      "overageRate": "0.001"
+    }
+  }
+}
